@@ -1,0 +1,99 @@
+.header-container {
+    position: sticky;
+    z-index: 1000;
+    top: 0;
+    background-color: rgba(217, 213, 154, 0.7);
+    backdrop-filter: blur(0.5rem);
+    box-shadow: 0 2px 6px rgba(15, 88, 8, 0.2);
+    padding: 0.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    &-logo {
+        height: 4.5rem;
+    }
+
+    &-h1 {
+        color: #42591E;
+        font-weight: 500;
+        padding-bottom: 0.2rem;
+    }
+
+    &-p {
+        color: #773C12;
+        max-width: 11rem;
+        font-size: 0.8rem;
+        padding-right: 2rem;
+    }
+
+    &-link {
+        padding-right: 1rem;
+    }
+
+    .auth-modal-container {
+        position: fixed;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background-color: rgba(0, 0, 0, 0.5);
+        display: flex;
+        justify-content: center;
+        align-items: flex-start; // Changé de 'center' à 'flex-start'
+
+        .auth-modal-content {
+            background-color: #F2F2F2;
+            padding: 2rem;
+            border-radius: 8px;
+            position: relative;
+            max-width: 400px;
+            width: 90%;
+            max-height: 85vh;
+            overflow-y: auto; // Scroll uniquement à l'intérieur
+            margin: 5vh 0;
+        }
+
+    }
+
+    .modal-content-menu-signIn{
+        background-color: #FFCD1E;
+        border: none;
+        border-radius: 2rem;
+        padding: 1rem;
+        box-shadow: 5px 5px 10px 0px rgba(96, 97, 16, 0.2);
+        font-family: "Gothic A1", sans-serif;
+        color: #773C12;
+    }
+
+    .mobileSigIn{
+        border-radius: 50%;
+    }
+
+    .modal-content-menu-signOut{
+        background-color: #ffce1e52;
+        border: none;
+        border-radius: 0.5rem;
+        padding: 0.5rem 1rem;
+        box-shadow: 5px 5px 10px 0px rgba(96, 97, 16, 0.2);
+        font-family: "Gothic A1", sans-serif;
+        color: #773C12;
+    }
+
+    .header-container-topLogo{
+        display: flex;
+        justify-content: space-around;
+    }
+
+}
+
+@media screen and (min-width: 800px) {
+    .header-container-link {
+        color: #42591E;
+        text-decoration: none;
+    }
+
+    .header-container-p{
+        max-width: fit-content;
+    }
+}

@@ -1,0 +1,520 @@
+.landing-header {
+    background-color: #773C12;
+    background-image: url('/Landing_GreenRoots_Smartphone.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    padding: 1rem;
+
+    &-h1 {
+        font-family: "Dela Gothic One", sans-serif;
+        text-transform: uppercase;
+        text-align: center;
+        line-height: 2.2rem;
+
+        color: #42591E;
+    }
+
+    &-p {
+        line-height: 1.2rem;
+        padding: 1rem;
+        text-align: center;
+        color: #8C471F;
+        font-size: 0.875rem;
+    }
+
+    &-container-btnPrdct {
+        display: flex;
+        justify-content: center;
+    }
+
+    &-btnPrdct {
+        padding: 1rem;
+        border: 2px solid #D9D59A;
+        background-color: #42591E;
+        border-radius: 2rem;
+        color: #D9D59A;
+        font-family: "Gothic A1", sans-serif;
+    }
+}
+
+.about-us {
+    text-align: center;
+    padding: 1rem;
+    background: linear-gradient(#773C12, #3d1e08);
+    color: #D9D59A;
+
+    &-stat {
+        border: 1px solid #D9D59A;
+        background-color: #8C471F;
+        border-radius: 0.5rem;
+        margin: 2rem 1rem;
+
+        &-aside {
+            padding: 1rem;
+        }
+
+        .bottom {
+            border-bottom: 1px solid #D9D59A;
+        }
+
+        &-em {
+            font-family: "Dela Gothic One", sans-serif;
+            //font-weight: 900;
+            font-size: 2.3rem;
+            display: flex;
+        }
+
+        &-img {
+            height: 2.3rem;
+            padding-right: 0.5rem;
+        }
+
+        &-p {
+            font-size: 0.825rem;
+            padding-top: 0.5rem;
+        }
+    }
+
+    &-h3 {
+        font-weight: bold;
+        font-size: 2rem;
+        padding: 1.5rem 0;
+    }
+
+    &-p {
+        font-size: 0.825rem;
+        line-height: 1.3rem;
+        padding: 1.5rem 0.5rem;
+    }
+}
+
+.main-goals {
+    padding: 1rem;
+    text-align: center;
+
+    .leaf {
+        margin: 0.5rem;
+        margin-bottom: 2rem;
+        width: 5rem;
+        height: 5rem;
+        background-color: #4CAF50;
+        border-radius: 0 50% 50% 50%;
+        box-shadow: 0 0 0 0.5rem #4caf4f54;
+        display: flex;
+        justify-content: center;
+    }
+
+    &-icon {
+        position: relative;
+        width: 3.5rem;
+    }
+
+    &-obj {
+        text-align: left;
+        border-radius: 0.5rem;
+
+        box-shadow: 12px 12px 24px #cecece, -12px -12px 24px #ffffff;
+        padding: 1rem;
+        margin: 1rem 0;
+
+        &-h4 {
+            font-size: 1.2rem;
+            font-weight: bold;
+            padding-bottom: 1rem;
+        }
+
+        &-p {
+            font-size: 0.875rem;
+        }
+
+    }
+
+    &-info {
+        z-index: 1;
+        color: #D9D59A;
+
+        &-strong {
+            font-family: "Dela Gothic One", sans-serif;
+            font-size: 2rem;
+
+        }
+
+        &-p {
+            margin-top: 1.5rem;
+        }
+    }
+
+    &-article {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .tree-trunk {
+        position: relative;
+        width: 80vw;
+        height: 20vh;
+        border-radius: 1rem;
+        margin: 1rem 0;
+        overflow: hidden;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+        .ring {
+            position: absolute;
+            border-radius: 60% 40% 50% 30%;
+
+            &-1 {
+                width: 20px;
+                height: 20px;
+            }
+
+            &-2 {
+                width: 30px;
+                height: 30px;
+            }
+
+            &-3 {
+                width: 55px;
+                height: 55px;
+                border-radius: 70% 60% 70% 40%;
+            }
+
+            &-4 {
+                width: 65px;
+                height: 65px;
+            }
+
+            &-5 {
+                width: 70px;
+                height: 70px;
+            }
+
+            &-6 {
+                width: 80px;
+                height: 80px;
+            }
+
+            &-7 {
+                width: 90px;
+                height: 90px;
+            }
+
+            &-8 {
+                width: 100px;
+                height: 100px;
+                border-radius: 80% 70% 70% 40%;
+            }
+
+            &-9 {
+                width: 120px;
+                height: 120px;
+            }
+
+            &-10 {
+                width: 160px;
+                height: 160px;
+            }
+
+            &-11 {
+                width: 180px;
+                height: 160px;
+            }
+
+            &-12 {
+                width: 200px;
+                height: 200px;
+            }
+
+            &-13 {
+                width: 230px;
+                height: 220px;
+            }
+
+            &-14 {
+                width: 280px;
+                height: 280px;
+            }
+
+            &-15 {
+                width: 330px;
+                height: 340px;
+            }
+        }
+
+    }
+
+    .tree-red {
+        background-color: #E52B67;
+    }
+
+    .tree-green {
+        background-color: #1C7042;
+    }
+
+    .tree-yellow {
+        background-color: #EEA63A;
+    }
+
+    .tree-brown {
+        background-color: #8C471F;
+    }
+
+    .ring-red {
+        border: 2px solid rgba(211, 46, 98, 0.6);
+        background: radial-gradient(circle, rgba(97, 18, 43, 0.05) 0%, rgba(97, 18, 43, 0.05) 50%, rgba(97, 18, 43, 0.1) 100%);
+    }
+
+    .ring-green {
+        border: 2px solid rgba(27, 100, 60, 0.6);
+        background: radial-gradient(circle, rgba(15, 61, 36, 0.05) 0%, rgba(15, 61, 36, 0.05) 50%, rgba(15, 61, 36, 0.1) 100%);
+    }
+
+    .ring-yellow {
+        border: 2px solid rgba(218, 151, 52, 0.6);
+        background: radial-gradient(circle, rgba(100, 70, 23, 0.05) 0%, rgba(100, 70, 23, 0.05) 50%, rgba(100, 70, 23, 0.1) 100%);
+    }
+
+    .ring-brown {
+        border: 2px solid rgba(129, 65, 28, 0.6);
+        background: radial-gradient(circle, rgba(92, 47, 20, 0.05) 0%, rgba(92, 47, 20, 0.05) 50%, rgba(92, 47, 20, 0.1) 100%);
+    }
+}
+
+.last-plants {
+    text-align: center;
+
+    .plants-yellow {
+
+        background-color: #F7BC00;
+    }
+
+    .plants-red {
+        background-color: #FFAF87;
+    }
+
+    .plants-green {
+        background-color: #A4D24F;
+    }
+
+    .last-plants-card {
+        display: flex;
+        flex-direction: column;
+        border-radius: 0.5rem;
+        margin: 1rem;
+
+        &-img-container {
+            position: relative;
+            overflow: hidden;
+            border-top-left-radius: 0.5rem;
+            border-top-right-radius: 0.5rem;
+            width: 100%;
+            height: 20rem;
+            margin-right: 0.5rem;
+
+            .card-img {
+                // object-fit:fill;
+                width: 100%;
+                height: 100%;
+            }
+
+            .card-svg {
+                position: absolute;
+                z-index: 1;
+                bottom: -8px;
+                left: 0;
+            }
+        }
+
+        .last-plants-content {
+            padding: 1.5rem;
+            text-align: left;
+
+            &-h2 {
+                padding-bottom: 1rem;
+                font-weight: bold;
+                font-size: 1.6rem;
+            }
+        }
+
+        .last-plants-btn {
+            position: relative;
+            left: -5.7rem;
+            background-color: transparent;
+            border: none;
+            margin-left: 1.5rem;
+            margin-bottom: 1rem;
+            display: flex;
+            align-items: center;
+
+            &-img-container {
+                width: 1.5rem;
+                height: 1.5rem;
+                border: 1px solid;
+                border-radius: 50%;
+                padding: 0.5rem;
+                display: flex;
+                justify-content: center;
+
+                .last-plants-btn-img {
+                    transform: rotate(-45deg);
+                    width: 100%;
+                }
+            }
+
+            &-p {
+                visibility: hidden;
+            }
+        }
+
+        .last-plants-btn:hover {
+            filter: invert(1);
+            left: 0;
+            padding-right: 0;
+            width: 9rem;
+            border: 1px solid;
+            border-radius: 2rem;
+            background-color: #73b8e0;
+            justify-content: space-between;
+
+            .last-plants-btn-img-container {
+                background-color: #a1d4f1;
+            }
+
+            .last-plants-btn-p {
+                visibility: visible;
+                padding: 0 0.2rem;
+            }
+        }
+    }
+}
+
+/* Responsive for tab */
+
+@media screen and (min-width: 600px) {
+    .landing-header {
+        background-color: #854610;
+        background-image: url('/Landing_GreenRoots_Desktop.png');
+        padding-top: 30%;
+        padding-left: 20%;
+
+        &-h1,
+        &-p {
+            text-align: left;
+            color: #D9D59A;
+            padding: 0;
+            padding-bottom: 2rem;
+            width: 70%;
+        }
+
+
+        &-container-btnPrdct {
+            justify-content: left;
+        }
+    }
+
+    .about-us {
+        padding: 5rem 6rem;
+        background: linear-gradient(#854610, #3d1e08);
+
+        &-stat-p {
+            text-align: left;
+            padding-left: 2.8rem;
+        }
+    }
+
+    .main-goals {
+        &-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+            row-gap: 1rem;
+
+            .main-goals-obj {
+                width: 35%;
+            }
+        }
+
+        .tree-trunk {
+            padding: 1.5rem;
+        }
+    }
+
+    .last-plants {
+        padding: 2rem 10rem;
+    }
+}
+
+@media screen and (min-width: 800px) {
+    .landing-header {
+        padding: 0;
+        background-size: contain;
+        height: 1024px;
+
+        &-container {
+            display: flex;
+            flex-direction: column;
+            //align-items: center;
+            padding: 15rem;
+            padding-left: 25rem;
+        }
+    }
+
+    .about-us {
+        &-p {
+            padding: 1.5rem 10rem;
+            font-size: 1rem;
+        }
+
+        &-stat {
+            margin: 3rem auto;
+            width: 50%;
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .bottom {
+            border-right: 1px solid #D9D59A;
+            padding-right: 3rem;
+            border-bottom: none;
+        }
+    }
+
+    .main-goals {
+        &-container {
+            padding:5rem;
+            .main-goals-obj {
+                width: 15%;
+            }
+        }
+
+        &-article{
+            margin: 8rem;
+            flex-direction: row;
+            column-gap: 1rem;
+        }
+    }
+
+    .last-plants{
+        padding: 2rem;
+        background-color: #42591E;
+
+        &-container{
+            display: flex;
+            justify-content: center;
+            
+
+            &-div{
+                width: 20rem;
+                padding: 0 3rem;
+
+                .last-plants-card{
+                    height: 30rem;
+                }
+            }
+        }
+    }
+}

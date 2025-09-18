@@ -1,0 +1,86 @@
+.accountModify-container{
+    margin: 1rem;
+    margin-top: 2rem;
+
+    &-profil{
+        text-align: end;
+        padding-bottom: 1rem;
+
+        &-name{
+            font-weight: 600;
+            color: #8C471F;
+        }
+    }
+
+    &-form{
+        font-family: "Poppins", sans-serif;
+        background-color: #F7F1DA;
+        padding: 2rem;
+        border-radius: 1rem;
+        box-shadow: 2px 2px 1rem #5229127c;
+
+        &-h1{
+            font-size: 1.25rem;
+            font-weight: 300;
+            padding-bottom: 0.5rem;
+        }
+
+        .space{
+            padding-top: 1.5rem;
+        }
+
+        .espace{
+            margin-bottom: 0.4rem;
+        }
+
+        &-input{
+            font-family: "Poppins", sans-serif;
+            color: #bb805e;
+            width: 90%;
+            padding: 0.4rem 1rem;
+            border: none;
+            border-radius: 2rem;
+            margin-top: 1rem;
+        }
+
+        .password-label{
+            font-size: 0.8rem;
+            color: #E52B67;
+        }
+    }
+
+    .control{
+        margin-top: 2rem;
+        display: flex;
+        justify-content: end;
+    }
+
+    &-button-cancel{
+        font-family: "Poppins", sans-serif;
+        font-weight: 300;
+        background-color: transparent;
+        border: none;
+        padding-right: 1rem;
+    }
+
+    &-button-validate{
+        font-family: "Poppins", sans-serif;
+        background-color:#8C471F;
+        color: #D9D59A;
+        border: none;
+        border-radius: 2rem;
+        padding: 1rem;
+    }
+}
+
+@media screen and (min-width: 800px) {
+    .accountModify-container{
+        padding: 4rem 2rem;
+
+        .accountModify-container-profil{
+            font-size: large;
+            padding-right: 3rem;
+            padding-bottom: 2rem;
+        }
+    }   
+}

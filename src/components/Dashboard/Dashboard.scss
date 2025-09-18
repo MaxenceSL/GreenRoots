@@ -1,0 +1,196 @@
+.dashboard-container {
+    padding: 1rem;
+
+
+    &-stat {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: repeat(2, 1fr);
+        grid-column-gap: 16px;
+        grid-row-gap: 16px;
+
+        .firstCart {
+            background: #f1e3dc;
+        }
+
+        .secondCart {
+            background-color: #eaecdb;
+        }
+
+        .thirdCart {
+            background-color: #ece2d0;
+        }
+
+        .fourthCart {
+            background-color: #f7ede5;
+        }
+
+        &-cart {
+            border-radius: 0.5rem;
+            padding: 1rem;
+
+            &-h1 {
+                padding-top: 2rem;
+                color: #8C471F;
+            }
+
+            .up {
+                color: #04910C;
+            }
+
+            .down {
+                color: #E52B67;
+            }
+
+            &-strong {
+                font-size: 0.75rem;
+
+                &-em {
+                    color: #737373;
+                    padding-left: 0.5rem;
+                }
+            }
+        }
+    }
+
+    &-transactions {
+        margin-top: 5rem;
+        border: 1px solid #9e9d9d;
+        border-radius: 0.5rem;
+        padding: 1rem 0.5rem 3rem;
+
+        &-table {
+            text-align: left;
+            width: 100%;
+
+            &-caption {
+                text-align: left;
+                font-size: 1.2rem;
+                font-weight: 600;
+                padding-bottom: 3rem;
+
+            }
+
+            &-thead {
+                border-bottom: 2px solid #c4c1c1;
+
+                th {
+                    color: #666666;
+                    padding-bottom: 0.5rem;
+                }
+
+                &-trbody {
+                    border-bottom: 1px solid #c4c1c1;
+
+                    th {
+                        padding-bottom: 1rem;
+                        padding-top: 1rem;
+                    }
+
+                    td {
+                        color: #414040;
+                    }
+                }
+
+            }
+        }
+    }
+
+    &-products {
+        margin-top: 5rem;
+        border: 1px solid #9e9d9d;
+        border-radius: 0.5rem;
+        padding: 1rem 0.5rem;
+
+        .rotate180deg {
+            transform: rotate(180deg);
+            fill: #b86738;
+        }
+
+        &-h1 {
+            font-size: 1.2rem;
+            font-weight: 600;
+            padding-bottom: 3rem;
+        }
+
+        &-div {
+            border: 1px solid #dd9a73;
+            border-radius: 0.5rem;
+            overflow: hidden;
+
+            &-h2 {
+                background-color: #dd9a73;
+                padding: 0.5rem;
+            }
+
+            &-nav-button {
+                width: 100%;
+                padding: 0.5rem;
+                background-color: transparent;
+                border: none;
+                border-top: 1px solid #dd9a7354;
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                cursor: pointer;
+
+                &-article {
+                    display: flex;
+
+                    .picture-container {
+                        display: flex;
+                        justify-content: center;
+                        height: 3rem;
+                        width: 3rem;
+                    }
+
+                    &-picture {
+                        object-fit: cover;
+                        height: 100%;
+                    }
+
+                    &-span {
+                        text-align: left;
+                        display: flex;
+                        flex-direction: column;
+                        justify-content: space-between;
+
+                        .order-number {
+                            font-size: 1.3rem;
+                            color: #414040;
+                        }
+                    }
+                }
+
+                &-details {
+                    padding: 1rem 0.5rem 0.5rem;
+                    display: grid;
+                    grid-template-columns: repeat(2, 4rem);
+                    grid-template-rows: repeat(3, 1fr);
+                    grid-column-gap: 0px;
+                    grid-row-gap: 0px;
+
+                    .details-carac {
+                        padding-bottom: 1rem;
+                        color: #414040;
+                    }
+
+                    em {
+                        color: black;
+                        font-weight: bold;
+                    }
+
+                    .tagSuccess {
+                        width: 5rem;
+                        background-color: #F3FFC8;
+                        padding: 0.5rem;
+                        border-radius: 1rem;
+                        color: #30B96E;
+                        font-size: 0.8rem;
+                        text-align: center;
+                    }
+                }
+            }
+        }
+    }
+}

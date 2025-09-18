@@ -1,0 +1,47 @@
+.accountMenu-nav{
+    font-family: "Poppins", sans-serif;
+    display: flex;
+    flex-direction: column;
+    margin: 1rem;
+
+    &-a{
+        display: flex;
+        justify-content: space-between;
+        border-bottom: 1px solid black;
+        padding: 0.5rem 0;
+        margin-bottom: 0.8rem;
+        text-decoration: none;
+
+        &-span{
+            font-weight: 300;
+            color: black;
+        }
+
+        &-svg{
+            transition: transform 0.5s ease;
+        }
+    }
+    
+}
+
+.accountMenu-nav-a.active  {
+    .accountMenu-nav-a-span{
+        color: #8C471F;
+        font-weight: 400;
+    }
+
+    .accountMenu-nav-a-svg {
+        transform: rotate(180deg);
+        fill: #8C471F;
+    }
+}
+
+@media screen and (min-width: 800px) {
+    .accountMenu-nav{
+        flex: 0 0 250px;
+        padding: 4rem 0rem;
+    }
+    
+}
+
+

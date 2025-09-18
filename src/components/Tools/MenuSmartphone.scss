@@ -1,0 +1,23 @@
+.menuSmart-container{
+    position: sticky;
+    z-index: 1000;
+    bottom: 0;
+    background-color: rgba(217, 213, 154, 0.7);
+    backdrop-filter: blur(0.5rem);
+    box-shadow: 0 2px 6px rgba(15, 88, 8, 0.1);
+    border-top-right-radius: 1rem;
+    border-top-left-radius: 1rem;
+    padding: 2rem;
+    display: flex;
+    justify-content: space-around;
+}
+
+.menuSmart-hide{
+    display: none;
+}
+
+@media screen and (min-width: 800px) {
+    .menuSmart-container{
+        visibility: hidden;
+    }
+}

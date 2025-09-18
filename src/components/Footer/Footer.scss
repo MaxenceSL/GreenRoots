@@ -1,0 +1,121 @@
+.footer-container {
+    // position: fixed;
+    // bottom: 0;
+    margin-top: 2rem;
+    background-color: #373A36;
+    border-top-left-radius: 1rem;
+    border-top-right-radius: 1rem;
+    color: #D9D59A;
+
+    &-header {
+        display: flex;
+        align-items: end;
+        padding-top: 2rem;
+
+        &-left-h1 {
+            text-transform: uppercase;
+            font-weight: 600;
+            padding: 0 1rem 1rem;
+        }
+
+        &-right-img {
+            width: 6rem;
+            padding: 0 2rem;
+        }
+    }
+
+    &-section {
+        display: flex;
+        padding-left: 1rem;
+
+        &-left {
+
+            &-a {
+                color: #D9D59A;
+                text-decoration: none;
+            }
+
+            &-h2 {
+                padding: 0.5rem 0;
+            }
+        }
+
+        &-right {
+            padding-left: 1.5rem;
+
+            &-p {
+                padding-top: 0.5rem;
+                font-size: 0.8rem;
+                line-height: 1rem;
+            }
+
+            &-btn {
+                background-color: transparent;
+                border: 2px solid #8C471F;
+                border-radius: 2rem;
+                color: #D9D59A;
+                margin-top: 1rem;
+                padding: 1rem;
+                text-transform: uppercase;
+            }
+        }
+    }
+
+    &-footer {
+        background-color: #000000;
+        text-align: center;
+        font-size: 0.8rem;
+        margin-top: 2rem;
+        padding: 1rem;
+    }
+}
+
+@media screen and (min-width: 800px) {
+    .footer-container {
+        margin: 0;
+
+        &-body {
+            display: flex;
+            color: #FAF1E4;
+            font-size: 1rem;
+            padding: 2rem 3rem;
+
+            &-contact{
+                width: 40%;
+            }
+
+            &-contact-article-p {
+                padding-bottom: 1rem;
+
+                strong{
+                    font-weight: bold;
+                }
+            }
+
+            &-links {
+                display: flex;
+                justify-content: space-between;
+
+
+                &-section{
+                    padding-left: 2rem;
+                    padding-top: 5rem;
+
+                    &-h2{
+                        font-weight: bold;
+                        padding-bottom: 1.5rem;
+                    }
+
+                    &-li{
+                        padding-bottom: 1rem;
+                        list-style: none;
+                    }
+                }
+
+                .footer-container-body-newsletter {
+                    width: 40%;
+                }
+            }
+        }
+    }
+}

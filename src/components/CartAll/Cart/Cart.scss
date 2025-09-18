@@ -1,0 +1,134 @@
+.blank {
+    color: transparent;
+}
+
+.padding-left {
+    padding-left: 3rem;
+}
+
+.top-article {
+    background-color: white;
+    margin-top: 0.5rem;
+
+    .cart-desc {
+        display: flex;
+        align-items: center;
+
+        .img-cart {
+            width: 2.7rem;
+            height: 2.7rem;
+        }
+    }
+}
+
+.cart-article-summary {
+    padding: 2rem 0.6rem;
+    text-align: right;
+
+    &-em {
+        color: #8C471F;
+        font-weight: 600;
+    }
+}
+
+.cart-btnPaiement-container {
+    display: flex;
+    justify-content: center;
+    margin: 0 1rem;
+
+    .cart-paiement {
+        background-color: #8C471F;
+        border: none;
+        width: 100%;
+        padding: 1rem 1.5rem;
+        border-radius: 2rem;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        color: #D9D59A;
+        font-size: 1rem;
+        box-shadow: 0 2px 0.5rem #5229127c;
+        cursor: pointer;
+    }
+
+    .cart-paiement:hover {
+        box-shadow: none;
+        background-color: #a77c63;
+    }
+}
+
+.align-items {
+    display: flex;
+
+    .delete-button__container {
+        background-color: transparent;
+        border: none;
+        .delete__button {
+            width: 25px;
+            height: 25px;
+        }
+    }
+}
+
+@media screen and (min-width: 800px) {
+    .cart {
+        padding: 3rem 5rem;
+        background-color: #e5d1ae;
+        flex: 1;
+    }
+
+    .screen800 {
+        //padding-left: 5rem;
+        flex-direction: row;
+        align-items: center;
+        padding-bottom: 1rem;
+        width: 80vw;
+        border-bottom: 1px solid rgba(122, 122, 122, 0.1450980392);
+    }
+
+    .cart-section {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        margin: 0;
+
+        .top-article {
+            flex-direction: row;
+            align-items: center;
+            padding-bottom: 1rem;
+            width: 80vw;
+            border-radius: 0.5rem;
+            background-color: #ffffff82;
+
+            strong {
+                font-size: 1.15rem;
+            }
+
+            .img-cart {
+                width: 5rem;
+                height: 5rem;
+            }
+
+            .cart-article-desc-span {
+                flex-direction: column;
+                justify-content: space-between;
+                width: auto;
+                padding-top: 0;
+            }
+        }
+    }
+
+    .cart-article-summary {
+        margin-top: 1rem;
+        padding-top: 0.5rem;
+        border-top: 1px solid rgba(122, 122, 122, 0.1450980392);
+    }
+
+    .cart-btnPaiement-container {
+        justify-content: end;
+
+        .cart-paiement {
+            width: 10rem;
+        }
+    }
+}

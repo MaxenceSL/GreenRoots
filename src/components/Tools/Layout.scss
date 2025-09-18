@@ -1,0 +1,24 @@
+.page-wrapper {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* le contenu central pousse le footer vers le bas même si le main est vide*/
+.page-wrapper {
+    main {
+        flex: 1;
+    }
+}
+
+@media  screen and (min-width: 800px) {
+    main{
+        display: flex;
+    }
+
+    main > * {
+        max-width: 100%;
+        min-width: 0; /* important pour permettre le shrink dans un flex container */
+        box-sizing: border-box;
+      }
+}

@@ -1,0 +1,17 @@
+.btnAddProduct {
+    display: flex;
+    align-items: center;
+    background-color: #8C471F;
+    border: none;
+    border-radius: 0.5rem;
+    margin: 1rem;
+    padding: 0.6rem 1rem;
+    color: #D9D59A;
+    box-shadow: 0 5px 10px #e9c2ac;
+
+    em {
+        // font-weight: 600;
+        font-size: 1.5rem;
+        padding-right: 0.5rem;
+    }
+}

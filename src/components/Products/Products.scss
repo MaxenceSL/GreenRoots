@@ -1,0 +1,234 @@
+.products {
+    background-color: #f2f2f2;
+}
+
+.products-h1 {
+    margin: 1rem
+}
+
+.products-article {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    //background-color: #f2f2f2;
+    padding: 0.6rem;
+    border-top: 1px solid #7a7a7a25;
+    //border-bottom: 1px solid #7a7a7a25;
+
+    &-img-container {
+        position: relative;
+        overflow: hidden;
+        border-radius: 0.5rem;
+        width: 4.5rem;
+        height: 4.5rem;
+        margin-right: 0.5rem
+    }
+
+    &-img {
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    &-desc {
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-end;
+        width: 10rem;
+
+        &-p {
+            padding-top: 0.5rem;
+            color: #7e867e;
+            line-height: 1.2rem;
+        }
+    }
+
+    &-callToAction-btnDetails,
+    &-desc-rating {
+        position: absolute;
+        visibility: hidden;
+    }
+
+    &-btnCart {
+        background-color: transparent;
+        border: none;
+        font-size: 1.625rem;
+        cursor: grab;
+    }
+}
+
+/*******Modal message erreur************/
+.modal-message {
+    position: fixed;
+    height: auto;
+    z-index: 1000;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 80%;
+}
+
+.modal-message-content {
+    position: relative;
+    background-color: #F2F2F2;
+    z-index: 1001;
+    box-shadow: 0 0 5px #42591E;
+    border-radius: 0.5rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: fit-content;
+}
+
+.close-button{
+    text-align: right;
+    border: none;
+    background-color: #8c471f00;
+    font-size: large;
+    align-self: flex-end;
+}
+
+.success-icon{
+    width: 1rem;
+    background-color: #D9D59A;
+    border-radius: 50%;
+    padding: 1rem;
+}
+
+.error-icon{
+    width: 2rem;
+}
+
+.succesful{
+    font-weight: bold;
+    font-size: 1.25rem;
+    padding-top: 1rem;
+}
+
+.error{
+    font-weight: bold;
+    font-size: 1.25rem;
+    padding-top: 1rem;
+    color: #cc0c39;
+}
+
+.success-message{
+    padding-top: 0.5rem;
+    padding-bottom: 1rem;
+}
+
+.error-message{
+    color: #cc0c39;
+}
+
+.button-continue{
+    border: none;
+    background-color: #42591E;
+    color: #D9D59A;
+    margin: 1rem;
+    margin-bottom: 2rem;
+    padding: 1rem;
+    border-radius: 0.5rem;
+    font-family: 'Tienne', sans-serif;
+    font-weight:bold ;
+}
+
+.button-retry{
+    border: none;
+    background-color: #cc0c39;
+    color: #D9D59A;
+    margin: 1rem;
+    margin-bottom: 2rem;
+    padding: 1rem;
+    border-radius: 0.5rem;
+    font-family: 'Tienne', sans-serif;
+    font-weight:bold ;
+}
+
+.continue{
+    background-color: #42591E;
+}
+
+@media screen and (min-width: 800px) {
+    .products-section {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-around;
+        margin: 0 10rem;
+        justify-content: flex-start;
+
+        .products-article {
+            flex-direction: column;
+            align-items: flex-start;
+            padding-bottom: 5rem;
+
+            &-img-container {
+                height: 20rem;
+                width: 30rem;
+            }
+
+            &-desc {
+                display: flex;
+                flex-direction: row;
+                justify-content: space-between;
+                padding-top: 1.5rem;
+                width: 30rem;
+
+                &-asideL {
+                    width: 60%;
+                }
+
+                h2 {
+                    text-transform: uppercase;
+                    font-size: 1.6rem;
+                    color: #42591E;
+                }
+
+                &-rating {
+                    visibility: visible;
+                    position: static;
+                }
+
+            }
+
+            &-callToAction {
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                width: 100%;
+                margin-top: 2rem;
+
+                &-btnDetails {
+                    visibility: visible;
+                    position: static;
+                    padding: 1rem;
+                    border-radius: 1.5rem;
+                    border: none;
+                    background-color: #8C471F;
+                    color: #D9D59A;
+                    cursor: grab;
+
+                }
+
+                &-btnDetails:hover {
+                    background-color: #bd8f75;
+                }
+
+                &-btnAddCart {
+                    display: flex;
+                    align-items: center;
+                    padding: 0.5rem 1rem;
+                    border-radius: 1.5rem;
+                    color: #42591E;
+                    border: 1px solid #42591E;
+                }
+            }
+        }
+
+        .bookmark {
+            padding-bottom: 1rem;
+        }
+    }
+
+}

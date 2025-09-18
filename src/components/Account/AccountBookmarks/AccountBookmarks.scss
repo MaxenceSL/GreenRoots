@@ -1,0 +1,74 @@
+.bookmark {
+    background-color: white;
+    border-radius: 1rem;
+    margin: 0.6rem;
+
+    .bookmarks-container {
+        display: flex;
+        align-items: self-start;
+    }
+}
+
+.bookmarks-btnAdd {
+    background-color: #8C471F;
+    border: none;
+    padding: 0.8rem 1rem;
+    border-radius: 2rem;
+    display: flex;
+    align-items: center;
+    color: #D9D59A;
+    box-shadow: 0 2px 0.5rem #5229127c;
+    cursor: pointer;
+
+    &-em {
+        font-size: 1.5rem;
+        padding-right: 0.5rem;
+    }
+}
+
+.bookmarks-btnAdd-container {
+    display: flex;
+    justify-content: center;
+    margin: 3rem;
+
+    .bookmarks-btnAdd:hover {
+        box-shadow: none;
+        background-color: #a77c63;
+    }
+}
+
+@media screen and (min-width: 800px) {
+
+    .bookmarks-section {
+        margin: 3rem;
+    }
+
+    .bookmarks-container {
+        flex-direction: column;
+        width: 17rem;
+
+        .bookmarks-img-container {
+            height: 15rem;
+            width: 17rem;
+        }
+    }
+
+    .bookmarks-container-desc {
+        flex-direction: column !important;
+        width: auto !important;
+    }
+
+    .AccountResize {
+        margin-top: 4rem;
+        padding-left: 25vw;
+        text-align: center;
+    }
+
+    .AccountOrderResize{
+        margin-top: 4rem;
+        .products-h1{
+            text-align: center;
+        }
+    }
+
+}
